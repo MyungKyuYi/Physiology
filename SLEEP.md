@@ -1,3 +1,8 @@
+
+# 수면 단계 정의 (AAMI)
+https://chatgpt.com/s/t_6b08e46605f88191944710f6c5cf98d3
+https://chatgpt.com/s/t_6b08e4b564fc81919179720acb934496
+
 # 수면 동역학 (Mooij, CIBM)
 https://chatgpt.com/s/t_6a49ac4f339881918fb01aa00f427076
 https://chatgpt.com/s/t_6a49ac5a5ccc8191882957bcbb468d3b
